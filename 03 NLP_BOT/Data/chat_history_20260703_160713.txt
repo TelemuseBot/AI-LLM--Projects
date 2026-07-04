@@ -1,0 +1,27 @@
+You: Hii
+Bot: Hey! Good to see you.
+
+You: Who are you 
+Bot: You can call me Bot.
+
+You: what are you
+Bot: I'm your friendly chatbot assistant!
+
+You: how to cure shoulder pain
+Bot: See you later!
+
+You: tell me a joke 
+Bot: I told my computer I needed a break, and it said no problem, it'll go to sleep.
+
+You: haha
+Bot: Hello! How can I help you today?
+
+You: who created you
+Bot: I was built by a developer using Python and NLTK!
+
+You: who is your developer 
+Bot: I was built by a developer using Python and NLTK!
+
+You: bye
+Bot: Goodbye! Have a great day!
+

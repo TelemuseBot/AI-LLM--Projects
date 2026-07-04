@@ -1,0 +1,49 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "Good morning", "Good evening", "What's up", "Hey there", "Yo"],
+      "responses": ["Hello! How can I help you today?", "Hi there! What can I do for you?", "Hey! Good to see you."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am leaving", "Have a good day", "Catch you later", "Talk to you soon"],
+      "responses": ["Goodbye! Take care.", "See you later!", "Bye! Have a great day."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Thanks a lot", "Appreciate it", "Thank you so much"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name", "Who are you", "What should I call you", "Tell me your name"],
+      "responses": ["I'm your friendly chatbot assistant!", "You can call me Bot.", "I'm a virtual assistant here to help you."]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you", "What's your age", "When were you created"],
+      "responses": ["I don't have an age, I'm just a program!", "I was created recently and I'm always learning."]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help me", "I need help", "Can you help me", "What can you do", "How do you work"],
+      "responses": ["I can chat with you and answer basic questions. Try asking me something!", "I'm here to assist you with simple queries."]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["What's the weather like", "Is it raining today", "Tell me the weather", "How's the weather"],
+      "responses": ["I can't check live weather yet, but you can look it up on a weather app!", "Sorry, I don't have real-time weather access right now."]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Make me laugh", "Say something funny", "Do you know any jokes"],
+      "responses": ["Why don't scientists trust atoms? Because they make up everything!", "I told my computer I needed a break, and it said no problem, it'll go to sleep."]
+    },
+    {
+      "tag": "creator",
+      "patterns": ["Who made you", "Who created you", "Who built this chatbot", "Who is your developer"],
+      "responses": ["I was built by a developer using Python and NLTK!", "A curious developer trained me to chat with you."]
+    }
+  ]
+}
