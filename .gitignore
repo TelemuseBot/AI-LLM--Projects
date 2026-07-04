@@ -18,12 +18,12 @@ env/
 dist/
 build/
 
-# FAISS Vector Database
+# FAISS
 faiss_index/
 
 # Streamlit
 .streamlit/
 
-# OS Files
+# OS
 Thumbs.db
 .DS_Store
